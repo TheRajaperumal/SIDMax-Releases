@@ -1,12 +1,12 @@
 {
-  "version": "0.0.1",
-  "release_date": "2026-11-27",
+  "version": "0.0.2",
+  "release_date": "2026-12-03",
   "product_name": "SIDMax RebarCraft Companion",
-  "tag_name": "v0.0.1",
-  "download_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.0.1/SIDMax_Update.zip",
-  "installer_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.0.1/SIDMax_RDA_v0.0.1_Setup_WPF.exe",
-  "license_manager_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.0.1/SIDMax-License_Manager.exe",
+  "tag_name": "v0.0.2",
+  "download_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.0.2/SIDMax_Update.zip",
+  "installer_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.0.2/SIDMax_RDA_v0.0.2_Setup_WPF.exe",
+  "license_manager_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.0.2/SIDMax-License_Manager.exe",
   "releases_page_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases",
-  "release_notes": "\u2022 Direct-from-ribbon Check for Updates with background auto-updater\n\u2022 Enforce 100% WPF modern CAD aesthetic (Zero-DCL policy)\n\u2022 Process-locking uninstaller interlock with automated cache scrubbing\n\u2022 Enhanced drawing history and command audit logging\n\u2022 38 tools and 90 commands operational",
+  "release_notes": "• SIDMax Dark Theme across License Activation and System Updates dialogs\n• Google & Sidmax-Automation Account browser sign-in with 30-day offline lease\n• AutoCAD modal ownership, ShowInTaskbar=False, and global Double-Escape window close\n• Rebar Detail With Lap enhancements, Bend Type preview, and Rebar CRAFT project integration",
   "mandatory": false
 }
