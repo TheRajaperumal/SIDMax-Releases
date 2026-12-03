@@ -6,7 +6,7 @@
   "download_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.0.2/SIDMax_Update.zip",
   "installer_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.0.2/SIDMax_RDA_v0.0.2_Setup_WPF.exe",
   "license_manager_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.0.2/SIDMax-License_Manager.exe",
-  "releases_page_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases",
+  "releases_page_url": "https://github.com/TheRajaperumal/SIDMax-Releases/releases/tag/v0.0.2",
   "release_notes": "• SIDMax Dark Theme across License Activation and System Updates dialogs\n• Google & Sidmax-Automation Account browser sign-in with 30-day offline lease\n• AutoCAD modal ownership, ShowInTaskbar=False, and global Double-Escape window close\n• Rebar Detail With Lap enhancements, Bend Type preview, and Rebar CRAFT project integration",
   "mandatory": false
 }
