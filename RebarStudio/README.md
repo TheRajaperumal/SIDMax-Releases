@@ -1,6 +1,6 @@
 # Rebar Studio · Setup Files & Releases
 
-Official releases, setup files, and update packages for **Rebar Studio** (Local-first PDF review and rebar detailing workstation).
+Official releases, setup files, and update packages for **Rebar Studio** (Local-first Windows 64-bit PDF review & structural detailing workstation).
 
 ---
 
@@ -12,16 +12,26 @@ Official releases, setup files, and update packages for **Rebar Studio** (Local-
 
 ---
 
-## ⚡ Automated In-App Updates (Option B)
+## 🛠️ Key Capabilities
 
-Rebar Studio includes built-in background auto-updating via `electron-updater`:
-- The application automatically checks this repository for updates (`latest.yml`).
-- When a new release is available, it silently downloads the package in the background with a percentage progress bar.
-- Clicking **↺ Restart & Update** applies the update in ~2 seconds with zero installer wizards.
+- **High-DPI PDF Rendering**: Fast, crisp MuPDF rendering tailored for large structural and engineering drawings.
+- **Standards-Compliant Annotations**: ISO 32000 PDF annotation export and import compatible with Foxit and Adobe Acrobat.
+- **Precision Measurement & CAD Tools**: Linear (`DLI`) and Angular (`DAN`) dimensions, Object Snap (`F3`), and Scale Calibration.
+- **Multi-View Workspace**: Split View across Vertical, Horizontal, and Grid modes, plus PDF bookmarks and Bar Schedules.
+- **AI Assistance**: Integrated local and cloud AI assistant for structural drawing review workflows.
+
+---
+
+## ⚡ Automated In-App Updates
+
+Rebar Studio includes built-in background auto-updating via GitHub Releases (`TheRajaperumal/SIDMax-Releases`):
+- Checks GitHub Releases (`TheRajaperumal/SIDMax-Releases`) automatically or manually via **File → Preferences → Updates → Check for update**.
+- Silently downloads `RebarStudio-Setup-v*.exe` in the background.
+- Prompts to save/close any open PDFs on quit and silently applies the Inno Setup update (`/VERYSILENT /SUPPRESSMSGBOXES /NORESTART`) so the updated version reflects on next launch.
 
 ### Auto-Updater Files
 - `latest.yml`: Update manifest containing the latest version, SHA-512 checksum, and package size.
-- `RebarStudio-Setup-v0.01.exe.blockmap`: Differential block map for rapid delta downloads.
+- `RebarStudio-Setup-v0.01.exe`: Windows 64-bit Inno Setup installer executable downloaded and applied by the in-app updater.
 
 ---
 
