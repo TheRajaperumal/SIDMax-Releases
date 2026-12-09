@@ -9,8 +9,6 @@ Official releases, setup files, and update packages for **Rebar Studio** (Local-
 | Version | Architecture | Installer Executable | Size | Release Date |
 | :--- | :--- | :--- | :--- | :--- |
 | **v0.07 (Latest)** | Windows 64-bit | [**RebarStudio-Setup-v0.07.exe**](https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.07/RebarStudio-Setup-v0.07.exe) | 120.6 MB | 2026-12-09 |
-| **v1.0.2** | Windows 64-bit | [RebarStudio-Setup-1.0.2.exe](https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v1.0.2/RebarStudio-Setup-1.0.2.exe) | 132.2 MB | 2026-11-22 |
-| **v1.0.1** | Windows 64-bit | [RebarStudio-Setup-1.0.1.exe](https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v1.0.1/RebarStudio-Setup-1.0.1.exe) | 132.2 MB | 2026-11-22 |
 
 ---
 
