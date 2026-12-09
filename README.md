@@ -10,7 +10,7 @@ This repository organizes official installers, auto-update manifests, and releas
 
 | Product Folder | Description | Latest Version | Direct Setup Link |
 | :--- | :--- | :--- | :--- |
-| [📁 **`RebarStudio/`**](./RebarStudio/) | Local-first PDF review and reinforcement detailing workstation | **v1.0.2** | [Download Installer (.exe)](https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v1.0.2/RebarStudio-Setup-1.0.2.exe) |
+| [📁 **`RebarStudio/`**](./RebarStudio/) | Local-first PDF review and reinforcement detailing workstation | **v0.07** | [Download Installer (.exe)](https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.07/RebarStudio-Setup-v0.07.exe) |
 | [📁 **`RebarCraft_Companion/`**](./RebarCraft_Companion/) | Automated rebar detailing & BBS engineering suite for AutoCAD (2018–2026) | **v0.10.0** | [View Setup Package](https://github.com/TheRajaperumal/SIDMax-Releases/releases/tag/v0.10.0) |
 
 ---
