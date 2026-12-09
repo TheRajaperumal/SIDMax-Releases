@@ -1,8 +1,8 @@
-version: 0.0.7
+version: 0.0.1
 files:
-  - url: RebarStudio-Setup-v0.07.exe
-    sha512: 6BDO4ssCi+Ue3x8qW5+3ZZD5iqMR9AVYeWE5ZKZj2V/QsaLqFpF0DoEZS3XOBx/YLJo3LozJWwo6UejP0308iQ==
-    size: 126504590
-path: RebarStudio-Setup-v0.07.exe
-sha512: 6BDO4ssCi+Ue3x8qW5+3ZZD5iqMR9AVYeWE5ZKZj2V/QsaLqFpF0DoEZS3XOBx/YLJo3LozJWwo6UejP0308iQ==
-releaseDate: '2026-12-09T04:46:20.953Z'
+  - url: RebarStudio-Setup-v0.01.exe
+    sha512: GonDxj+kAb2XzKi22pao8tUgBjpFIagG2tDR9ZPa/667aaOU9bAPxe9L42iewXcbAdNm/yj3662EfGrq0wvXsg==
+    size: 126498939
+path: RebarStudio-Setup-v0.01.exe
+sha512: GonDxj+kAb2XzKi22pao8tUgBjpFIagG2tDR9ZPa/667aaOU9bAPxe9L42iewXcbAdNm/yj3662EfGrq0wvXsg==
+releaseDate: '2026-12-09T16:43:49.918Z'
