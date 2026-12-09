@@ -8,7 +8,7 @@ Official releases, setup files, and update packages for **Rebar Studio** (Local-
 
 | Version | Architecture | Installer Executable | Size | Release Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **v0.07 (Latest)** | Windows 64-bit | [**RebarStudio-Setup-v0.07.exe**](https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.07/RebarStudio-Setup-v0.07.exe) | 120.6 MB | 2026-12-09 |
+| **v0.01 (Latest)** | Windows 64-bit | [**RebarStudio-Setup-v0.01.exe**](https://github.com/TheRajaperumal/SIDMax-Releases/releases/download/v0.01/RebarStudio-Setup-v0.01.exe) | 120.6 MB | 2026-12-09 |
 
 ---
 
@@ -21,7 +21,7 @@ Rebar Studio includes built-in background auto-updating via `electron-updater`:
 
 ### Auto-Updater Files
 - `latest.yml`: Update manifest containing the latest version, SHA-512 checksum, and package size.
-- `RebarStudio-Setup-v0.07.exe.blockmap`: Differential block map for rapid delta downloads.
+- `RebarStudio-Setup-v0.01.exe.blockmap`: Differential block map for rapid delta downloads.
 
 ---
 
